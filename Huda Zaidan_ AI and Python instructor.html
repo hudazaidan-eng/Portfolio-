@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Huda Zaidan: AI and Python instructor</title>
+<meta name="claude:search" content="Portfolio website of Huda Zaidan, an AI and Python instructor. Visitors browse practical projects, teaching experience and tools, with a small runnable notebook cell in the header.">
+<link href="https://fonts.googleapis.com/css2?family=Tinos:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f1f3f5;--ink:#1f2a37;--mute:#52606d;--line:#cfd8e0;--cell:#ffffff;--accent:#0369a1;--sun:#87ceeb;--on:#10263a;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:inherit}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Times New Roman",Tinos,serif}
+main{max-width:860px;margin:auto;padding:40px 20px 56px}
+h1,h2,h3{font-family:"Times New Roman",Tinos,serif;line-height:1.25;margin:0}
+h1{font-size:clamp(2.6rem,9vw,5rem)}h2{font-size:1.9rem;margin:56px 0 16px}h3{font-size:1.2rem}
+a{color:var(--accent)}p{margin:8px 0;max-width:66ch}
+.cell{background:var(--cell);border:1px solid var(--line);border-left:8px solid var(--sun);border-radius:4px;padding:16px;margin-top:24px}
+pre{margin:0 0 12px;white-space:pre-wrap;font-size:.95rem}
+button{font:700 1rem "Times New Roman",Tinos,serif;border:1px solid var(--line);background:var(--cell);color:var(--ink);border-radius:4px;padding:6px 14px;cursor:pointer}
+button[aria-pressed="true"],#run{background:var(--sun);border-color:var(--sun);color:var(--on)}
+button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.f{display:flex;gap:8px;flex-wrap:wrap}
+article{border-top:1px solid var(--line);padding:18px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:8px 24px}
+article[hidden]{display:none}article p{margin:0}small{display:block;color:var(--mute);font-size:.9rem;margin-top:4px}
+dt{font-weight:600;margin-top:12px}dd{margin:0;color:var(--mute)}
+.head{display:flex;justify-content:space-between;align-items:center;gap:24px}.head svg{width:220px;flex:none}.head path{stroke:var(--accent);stroke-width:1;opacity:.45;fill:none}.head circle{fill:var(--bg);stroke:var(--accent);stroke-width:2.5}
+@media(max-width:600px){article{grid-template-columns:1fr}.head svg{width:110px}}
+</style></head><body><main>
+<div class="head"><h1>Huda Zaidan</h1><svg viewBox="0 0 220 140" aria-hidden="true"><path d="M20 35L110 20M20 35L110 70M20 35L110 120M20 105L110 20M20 105L110 70M20 105L110 120M110 20L200 45M110 20L200 95M110 70L200 45M110 70L200 95M110 120L200 45M110 120L200 95"/><g><circle cx="20" cy="35" r="8"/><circle cx="20" cy="105" r="8"/><circle cx="110" cy="20" r="8"/><circle cx="110" cy="70" r="8"/><circle cx="110" cy="120" r="8"/><circle cx="200" cy="45" r="8"/><circle cx="200" cy="95" r="8"/></g></svg></div>
+<p>AI and Python instructor, computer engineer, and M.Sc. student in Artificial Intelligence and Robotics at The University of Jordan. I teach by building: every concept becomes something students can run, test and present.</p>
+<div class="cell"><pre>huda = Instructor(languages=["Arabic", "English"])
+huda.teach(["Python", "AI", "Unity"])</pre><button id="run">Run cell</button><p id="out" aria-live="polite"></p></div>
+
+<h2>Practical projects</h2>
+<div class="f"><button data-f="all" aria-pressed="true">All</button><button data-f="ai" aria-pressed="false">Python and AI</button><button data-f="other" aria-pressed="false">Web, hardware and business</button></div>
+<article data-c="ai"><h3>Sign-language smart home</h3><p>A smart home for deaf and non-speaking people, controlled by sign language.<small>Python, YOLO, Raspberry Pi</small></p></article>
+<article data-c="ai"><h3>AI-assisted web building camp</h3><p>Zain and Replit summer camp: students built and deployed websites with AI tools, ending in a hackathon that I led and evaluated.<small>Replit AI, 24 training hours</small></p></article>
+<article data-c="other"><h3>Book e-commerce website</h3><p>Home page, checkout and admin dashboard. <a href="https://github.com/hudazaidan/ecommerce-books-by-wordpress.git" target="_blank" rel="noopener">View the code on GitHub</a><small>WordPress, HTML, CSS, JavaScript</small></p></article>
+<article data-c="other"><h3>Arduino builds</h3><p>Hands-on projects such as a car reversing system and soil moisture monitoring.<small>Arduino, sensors, servo motors, LCD</small></p></article>
+<article data-c="other"><h3>Business process consulting</h3><p>RAC and Bank Aljazira projects: mapping and analyzing business processes and enterprise architecture.<small>ARIS</small></p></article>
+
+<h2>Teaching experience</h2>
+<article><h3>Algorithmics</h3><p>Nine-month courses in Python with applied AI, Artificial Intelligence (in English) and Unity 3D game development.<small>February 2025 to present</small></p></article>
+<article><h3>Bashaer Alhuda School</h3><p>Technology lab supervisor and digital skills trainer, grades 1 to 10.<small>August 2025 to present</small></p></article>
+<article><h3>Training programs</h3><p>JeelCode, MeTutors, Patrons (AI in business), Zain, SHAI, GIG Training, KawkabAI and the Crown Prince Foundation.</p></article>
+
+<h2>Tools I work with</h2>
+<dl><dt>AI and generative AI</dt><dd>YOLO, CNN model training, Gemini, Claude, Flow, Mage, Qwen, Runway, Google AI Studio, Gamma, Napkin, Replit</dd>
+<dt>Programming and web</dt><dd>Python, C++, C#, HTML, CSS, JavaScript, WordPress, Unity, Roblox</dd>
+<dt>Hardware and business</dt><dd>Raspberry Pi, Arduino, ARIS, RPA</dd></dl>
+
+<h2>Contact</h2>
+<p><a href="mailto:hudazaidan617@gmail.com">hudazaidan617@gmail.com</a></p>
+<p><a href="https://www.linkedin.com/in/huda-zaidan-214163283/" target="_blank" rel="noopener">LinkedIn profile</a></p>
+</main><script>
+document.getElementById('run').onclick=()=>{document.getElementById('out').textContent='Ready to teach: project-based courses in Python and AI, in Arabic or English.'};
+const bs=document.querySelectorAll('[data-f]');
+bs.forEach(b=>b.onclick=()=>{bs.forEach(x=>x.setAttribute('aria-pressed',x===b));document.querySelectorAll('[data-c]').forEach(a=>a.hidden=b.dataset.f!=='all'&&a.dataset.c!==b.dataset.f)});
+</script></body></html>
